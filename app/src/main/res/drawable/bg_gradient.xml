@@ -1,0 +1,29 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Gradient Background -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#0D47A1"
+                android:endColor="#6A1B9A"
+                android:angle="270"/>
+        </shape>
+    </item>
+
+    <!-- Tambah pola bintang menggunakan drawable repeat (opsional) -->
+    <!--
+    <item android:drawable="@drawable/stars_pattern"/>
+    -->
+</layer-list>
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+android:type="radial"
+android:gradientRadius="600dp"
+android:startColor="#1D4ED8"
+android:centerColor="#FAD04A"
+android:endColor="#6B21A8" />
+    <?xml version="1.0" encoding="utf-8"?>
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+android:type="linear"
+android:startColor="#0A4DFF"
+android:endColor="#6A00AA"
+android:angle="270" />

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:padding="24dp">
+
+    <!-- Logo Otak -->
+    <ImageView
+        android:id="@+id/logoBrain"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@android:drawable/star_big_on"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp" />
+
+    <!-- Teks SMARTJS -->
+    <TextView
+        android:id="@+id/titleSmart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SMARTJS"
+        android:textColor="#FFFFFF"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:layout_below="@id/logoBrain"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+    <!-- Teks QUIZ -->
+    <TextView
+        android:id="@+id/titleQuiz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="QUIZ"
+        android:textColor="#FFE24A"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:layout_below="@id/titleSmart"
+        android:layout_centerHorizontal="true" />
+
+    <!-- Progress Loading -->
+    <ProgressBar
+        android:id="@+id/loadingBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="200dp"
+        android:layout_height="10dp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/titleQuiz"
+        android:layout_marginTop="60dp"
+        android:progress="50"
+        android:max="100"
+        android:progressDrawable="@drawable/progress_style" />
+
+    <!-- Text Loading -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Loading..."
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/loadingBar"
+        android:layout_marginTop="12dp" />
+
+</RelativeLayout>

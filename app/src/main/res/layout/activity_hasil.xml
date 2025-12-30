@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_result"
+    android:padding="24dp">
+
+    <!-- ======= TITLE ======= -->
+    <TextView
+        android:id="@+id/txtCongrats"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SELAMAT!"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"/>
+
+    <!-- ======= TROPHY ======= -->
+    <ImageView
+        android:id="@+id/imgTrophy"
+        android:layout_width="170dp"
+        android:layout_height="170dp"
+        android:src="@drawable/ic_trophy"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/txtCongrats"
+        android:layout_marginTop="20dp"/>
+
+    <!-- ======= SCORE ======= -->
+    <TextView
+        android:id="@+id/txtScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="95"
+        android:textSize="64sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/imgTrophy"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/txtFinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Skor Akhirmu"
+        android:textSize="18sp"
+        android:textColor="#EEEEEE"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/txtScore"/>
+
+    <!-- ======= BUTTON LIHAT JAWABAN ======= -->
+    <LinearLayout
+        android:id="@+id/btnLihatJawaban"
+        android:layout_width="260dp"
+        android:layout_height="58dp"
+        android:background="@drawable/bg_btn_blue"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:orientation="horizontal"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/txtFinal"
+        android:layout_marginTop="50dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Lihat Jawaban"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:src="@drawable/ic_search"/>
+    </LinearLayout>
+
+    <!-- ======= BUTTON KEMBALI HOME ======= -->
+    <LinearLayout
+        android:id="@+id/btnHome"
+        android:layout_width="260dp"
+        android:layout_height="58dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/bg_btn_purple"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:orientation="horizontal"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/btnLihatJawaban">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Kembali ke Home"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:src="@drawable/ic_home_outline"/>
+    </LinearLayout>
+
+    <!-- ======= BOTTOM USER BAR ======= -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:layout_alignParentBottom="true"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:orientation="horizontal"
+        android:gravity="start|center_vertical">
+
+        <ImageView
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/ic_user_avatar"
+            android:background="@drawable/bg_avatar_gloww"
+            android:padding="5dp"
+            android:layout_marginEnd="10dp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Username"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Usernnana"
+                android:textColor="#DDDDDD"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

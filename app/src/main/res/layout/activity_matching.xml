@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@drawable/bg_gradient_matching">
+
+    <!-- TIMER -->
+    <TextView
+        android:id="@+id/timer"
+        android:layout_width="90dp"
+        android:layout_height="40dp"
+        android:layout_centerHorizontal="true"
+        android:gravity="center"
+        android:background="@drawable/bg_timer"
+        android:text="0:12"
+        android:textColor="#004B8C"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="20dp"/>
+
+    <!-- PERTANYAAN -->
+    <TextView
+        android:id="@+id/labelPertanyaan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pertanyaan 6/10"
+        android:textColor="#FFFFFF"
+        android:textSize="11sp"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="1dp"/>
+
+    <!-- JUDUL -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/timer"
+        android:layout_marginTop="25dp"
+        android:text="Mencocokkan Pasangan"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="26sp"/>
+
+    <!-- SUBTITLE -->
+    <TextView
+        android:id="@+id/subTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Pasangkan tipe data Java dengan deskripsi yang tepat:"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"/>
+
+    <!-- KIRI - TIPE DATA -->
+    <LinearLayout
+        android:id="@+id/colLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@id/subTitle"
+        android:layout_marginTop="50dp"
+        android:layout_alignParentStart="true">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TIPE DATA"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="50dp"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/itemInt"
+            android:layout_width="180dp"
+            android:layout_height="55dp"
+            android:gravity="center"
+            android:text="int"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="@drawable/bg_card_small"/>
+
+        <TextView
+            android:id="@+id/itemDouble"
+            android:layout_width="180dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="double"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="@drawable/bg_card_small"/>
+
+        <TextView
+            android:id="@+id/itemBoolean"
+            android:layout_width="180dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="boolean"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="@drawable/bg_card_small"/>
+    </LinearLayout>
+
+    <!-- KANAN - DESKRIPSI -->
+    <LinearLayout
+        android:id="@+id/colRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentEnd="true"
+        android:layout_alignTop="@id/colLeft">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DESKRIPSI"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="50dp"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/desc1"
+            android:layout_width="180dp"
+            android:layout_height="55dp"
+            android:gravity="center"
+            android:text="Bilangan desimal"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:background="@drawable/bg_card_small"/>
+
+        <TextView
+            android:id="@+id/desc2"
+            android:layout_width="180dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="True/False"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:background="@drawable/bg_card_small"/>
+
+        <TextView
+            android:id="@+id/desc3"
+            android:layout_width="180dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="Memori akses acak"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:background="@drawable/bg_card_small"/>
+    </LinearLayout>
+
+    <!-- TOMBOL PILIHAN -->
+    <LinearLayout
+        android:id="@+id/opsiLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_below="@id/colLeft"
+        android:layout_marginTop="50dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPlus"
+            android:layout_width="80dp"
+            android:layout_height="55dp"
+            android:text="+"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:background="@drawable/bg_pilih_blue"/>
+
+        <Button
+            android:id="@+id/btnMinus"
+            android:layout_width="80dp"
+            android:layout_height="55dp"
+            android:layout_marginStart="20dp"
+            android:text="-"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:background="@drawable/bg_pilih_yellow"/>
+
+        <Button
+            android:id="@+id/btnAsterisk"
+            android:layout_width="80dp"
+            android:layout_height="55dp"
+            android:layout_marginStart="20dp"
+            android:text="*"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:background="@drawable/bg_pilih_purple"/>
+    </LinearLayout>
+
+    <!-- TOMBOL KONFIRMASI -->
+    <Button
+        android:id="@+id/btnKonfirmasi"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/opsiLayout"
+        android:layout_marginTop="40dp"
+        android:text="Konfirmasi Jawaban"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_button_blue"/>
+
+</RelativeLayout>
